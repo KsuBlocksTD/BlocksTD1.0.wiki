@@ -5,6 +5,7 @@
 
 ## ★ Player Actions
 
+### ➤ Upgrade Sword
 * Players start off with unbreakable wooden swords that can be upgraded with coins:
   * Stone
   * Iron
@@ -12,10 +13,12 @@
   * Diamond
   * Netherite
 
+### ➤ Enchant Sword
 * Players can also spend money to apply enchantments to their swords: 
   * Sweeping Edge
   * Slowness 
 
+### ➤ Self-Apply Statuses
 * Players can also spend money to apply status effects to themselves:
   * Strength
   * Swiftness
@@ -27,6 +30,8 @@
 
 
 ## ★ Towers
+
+### ➤ Upgrade & Build
 * Players can build the following tower types:
   * Basic   -  500 Coins  ->  5  Range  |  10 Damage  /  20 Ticks
   * Fast    -  300 Coins  ->  4  Range  |  3  Damage  /  5  Ticks
@@ -38,14 +43,16 @@
 
 
 ## ★ Mobs
-* Zombie: Basic Mob
-  * Golden Chestplate Zombie: More tanky variant
 
+### ➤ Basic Mobs
+* Zombie:
+  * Golden Chestplate Zombie: More tanky variant
 * Iron Golem: Tanky Mob
 
+### ➤ Support Mobs
 * Witch: 
 
-## ★ Test
+
 
 
 ## ★ Commands
