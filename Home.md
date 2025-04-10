@@ -1,11 +1,11 @@
 # **【KSUBlocks Tower Defense】**
 
 
-## **What is KSUBlocks Tower Defense?**
+## > **What is KSUBlocks Tower Defense?**
 Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a game mode in the Tower Defense genre, notably inspired by Bloons TD6. However, we wanted to apply our own twists to it: The player is able to work solo or together with friends to defend against an oncoming wave of mobs using, not just towers, but also their own weapons and tools! Our plugin is also entirely configurable such as to allow for easy balance changes and future updates.
 
 
-## **Basic Rules & Mechanics**
+## > **Basic Rules & Mechanics**
 1. You have a limited number of hearts, do not lose them!
 
 2. Hoards of hostile mobs are swarming your map!
@@ -23,7 +23,7 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 ***
 
 
-## **Advanced Information for Players**
+## > **Advanced Information for Players**
 [How To Play](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
 
 [Commands](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
@@ -34,7 +34,7 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 ***
 
 
-## **Advanced Information for Admins**
+## > **Advanced Information for Admins**
 [Setup & Installation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
 
 [Config.yml](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
@@ -46,7 +46,7 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 
 ***
 
-## **Development**
+## > **Development**
 [Known Bugs](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
 
 [Incomplete Ideas](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
