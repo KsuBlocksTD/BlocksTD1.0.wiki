@@ -5,7 +5,7 @@
 
 ## ★ Installation
 
-### ➤ .jar Installation
+### ▷ .jar Installation
 1. Download the plugin as a .jar file
 2. Drop the .jar file into your server's plugins folder
     * Upon server startup, the plugin should be enabled
