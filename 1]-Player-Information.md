@@ -13,15 +13,26 @@
   * Diamond
   * Netherite
 
+![Swords](https://github.com/user-attachments/assets/efc37a64-fa40-4b3e-ae1a-94197830f6e4)
+
+
 ### ▷ Enchant Sword
 * Players can also spend money to apply enchantments to their swords: 
   * Sweeping Edge
-  * Slowness 
+  * Slowness
+
+![Enchanted_Book_JE1_BE1](https://github.com/user-attachments/assets/a1ef4a6c-3aa3-48d1-9bb0-1973b5825d11)
+![Slowness_JE4](https://github.com/user-attachments/assets/0be01bba-0b2c-4399-91f4-fe609deed1e7)
+
 
 ### ▷ Self-Apply Statuses
 * Players can also spend money to apply status effects to themselves:
   * Strength
   * Swiftness
+
+![Strength_JE3_BE2](https://github.com/user-attachments/assets/05da4df7-757f-47ef-8d92-74ffd309b61f)
+![Speed_JE3_BE2](https://github.com/user-attachments/assets/1d922fa6-da30-432c-94d5-b8fe417fcbc2)
+
 
 * Players can build towers with coins
   * These towers can be upgraded, gaining some of the following: Damage, range, fire rate, improved utility
