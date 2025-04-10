@@ -7,7 +7,7 @@
 ## - Config.yml
 
 
-## - In-Game Commands
+## - Commands
 
 
 ## - Map Creation
