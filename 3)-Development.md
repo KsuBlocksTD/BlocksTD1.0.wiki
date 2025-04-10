@@ -1,7 +1,7 @@
-# Development Notes
+# 【Development Notes】
 
-## Known Bugs
+## (3.1) Known Bugs
 
-## Incomplete Ideas
+## (3.2) Incomplete Ideas
 
-## Compatibility
+## (3.3) Compatibility
