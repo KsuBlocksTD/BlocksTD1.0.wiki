@@ -50,13 +50,13 @@
 
 ## - Commands
 
-### | /mtd - Minecraft Tower Defense
+### > /mtd - Minecraft Tower Defense
   * /mtd hub - Teleports you (and your party members) to the Hub Zone
   * /mtd party help [page #] - Provides the help page with commands in chat
   * /mtd party create [party name]
 
 
-### | /party
+### > /party
   * /party accept [party name] - Accepts the latest party invite or from a specific party
   * /party deny [party name] - Denies the latest party invite or from a specific party
   * /party invite {player name} - Invite a player to your party
