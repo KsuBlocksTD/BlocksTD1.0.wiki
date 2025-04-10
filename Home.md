@@ -39,20 +39,20 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 
 
 ## - More Information for Admins
-[Setup & Installation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--tips--tricks): Learn how to compile and/or install the plugin & verify the plugin is running
+[Setup & Installation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#--setup--installation): Learn how to compile and/or install the plugin & verify the plugin is running
 
-[Config.yml](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): 
+[Config.yml](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#--configyml): The configuration file detailed and explained!
 
-[Commands](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): All your available commands shown and explained!
+[Commands](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#--commands): All your available commands shown and explained!
 
-[Map Creation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
+[Map Creation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#--map-creation): How to create your own functional map!
 
 
 ***
 
 ## - Development
-[Known Bugs](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
+[Known Bugs](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#--known-bugs): There's a moth in my desktop?
 
-[Incomplete Ideas](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
+[Incomplete Ideas](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#--incomplete-ideas): Ideas that did not come to fruition
 
-[Compatibility](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
+[Compatibility](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#--compatibility): Compatibility notes
