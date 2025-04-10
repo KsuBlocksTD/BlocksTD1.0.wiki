@@ -1,13 +1,13 @@
 # 【Advanced Admins】
 
 
-## (2.1) Setup & Installation
+## - Setup & Installation
 
 
-## (2.2) Config.yml
+## - Config.yml
 
 
-## (2.3) In-Game Commands
+## - In-Game Commands
 
 
-## (2.4) Map Creation
+## - Map Creation
