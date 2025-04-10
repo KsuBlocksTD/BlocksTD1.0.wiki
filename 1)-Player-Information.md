@@ -1,4 +1,4 @@
-# 【Advanced Information for Players】
+# 【Advanced Players】
 
 
 ## (1.1) Player Actions
