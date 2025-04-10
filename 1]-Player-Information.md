@@ -3,7 +3,7 @@
 
 
 
-## ✩ Player Actions
+## ⭐ Player Actions
 
 * Players start off with unbreakable wooden swords that can be upgraded with coins:
   * Stone
