@@ -1,11 +1,11 @@
 # 【KSUBlocks Tower Defense】
 
 
-## > What is KSUBlocks Tower Defense?
+## - What is KSUBlocks Tower Defense?
 Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a game mode in the Tower Defense genre, notably inspired by Bloons TD6. However, we wanted to apply our own twists to it: The player is able to work solo or together with friends to defend against an oncoming wave of mobs using, not just towers, but also their own weapons and tools! Our plugin is also entirely configurable such as to allow for easy balance changes and future updates.
 
 
-## > Basic Rules & Mechanics
+## - Basic Rules & Mechanics
 1. You have a limited number of hearts, do not lose them!
 
 2. Hoards of hostile mobs are swarming your map!
@@ -23,30 +23,34 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 ***
 
 
-## > Advanced Information for Players
-[How To Play](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
+## - More Information for Players
+[Player Actions](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--player-actions): Learn more about what you as a player can do!
 
-[Commands](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
+[Towers](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--towers): Learn about tower types and upgrades!
 
-[Tips & Tricks](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
+[Mobs](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--mobs): Learn about what you're going up against!
+
+[Commands](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--commands): All your available commands shown and explained!
+
+[Tips & Tricks](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--tips--tricks): Might be helpful!
 
 
 ***
 
 
-## > Advanced Information for Admins
-[Setup & Installation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
+## - More Information for Admins
+[Setup & Installation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--tips--tricks): Learn how to compile and/or install the plugin & verify the plugin is running
 
-[Config.yml](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
+[Config.yml](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): 
 
-[In-Game Commands](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
+[Commands](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): All your available commands shown and explained!
 
 [Map Creation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
 
 
 ***
 
-## > Development
+## - Development
 [Known Bugs](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
 
 [Incomplete Ideas](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki): [Brief Info: Update Link upon completion]
