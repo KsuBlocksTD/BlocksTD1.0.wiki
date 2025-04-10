@@ -3,16 +3,16 @@
 
 
 
-## - Installation
+## ✩ Installation
 
-### > .jar Installation
+### ➤ .jar Installation
 1. Download the plugin as a .jar file
 2. Drop the .jar file into your server's plugins folder
     * Upon server startup, the plugin should be enabled
     * If the server is already running when installed, operators can run "/reload confirm" to recompile the server and enable the plugin
 
 
-### > Manual Compilation
+### ➤ Manual Compilation
 1. Compile the plugin (IntelliJ)
     * Open the project in the IDE, select the file option at the top left of the screen, select ‘Project Structure,’ then under ‘Project Settings,’ select ‘Artifacts’ 
     * Create a new artifact with the plus sign (+) at the top-left of the window, selecting it as a JAR file, also ‘From modules with dependencies...,’ and then selecting OK at the bottom right of the pop-up 
@@ -30,25 +30,25 @@
 
 
 
-## - Config.yml
+## ✩ Config.yml
 
-### > Upgrades
+### ➤ Upgrades
   * WIP
 
 
-### > Economy
+### ➤ Economy
   * WIP
 
 
 
 
-## - Commands
+## ✩ Commands
 
-### > /party
+### ➤ /party
   * WIP
 
 
-### > /tdmap - Tower Defense Map
+### ➤ /tdmap - Tower Defense Map
   * /tdmap help [page #] – Shows the list of all tdmap commands 
   * /tdmap list [page #] – Shows the list of all existing maps 
   * /tdmap create {map ID} – Creates a new map with corresponding ID 
@@ -59,7 +59,7 @@
   * /tdmap info {map ID} - Shows all waypoints' positions on the map
 
 
-### > /Apply-Upgrade
+### ➤ /Apply-Upgrade
   * /Apply-Upgrade {upgrade-type} {tier} - Self apply an upgrade
     * Valid upgrade types are Swiftness, Strength, Material, Slowness, Sweeping Edge
     * Valid tier values are 0-5
@@ -67,7 +67,7 @@
 
 
 
-## - Map Creation
+## ✩ Map Creation
 1. Design the map
     * It is a good idea to have a clear and distinct path from start to end: It is recommended to highlight this through usage of blocks or paths.
 
