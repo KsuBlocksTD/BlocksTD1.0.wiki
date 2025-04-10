@@ -11,6 +11,9 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 ## ★ Basic Rules & Mechanics
 1. You have a limited number of hearts, do not lose them!
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ![Shaking_hearts](https://github.com/user-attachments/assets/090e4d7b-5e50-41ed-ae8f-c73a05d372ee)
+
+
 2. Hoards of hostile mobs are swarming your map!
     * Should they reach the end of the map's path, you will lose hearts
     * Defeat them to earn coins!
