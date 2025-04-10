@@ -3,7 +3,7 @@
 
 
 
-## ✩ Installation
+## ★ Installation
 
 ### ➤ .jar Installation
 1. Download the plugin as a .jar file
@@ -30,7 +30,7 @@
 
 
 
-## ✩ Config.yml
+## ★ Config.yml
 
 ### ➤ Upgrades
   * WIP
@@ -42,7 +42,7 @@
 
 
 
-## ✩ Commands
+## ★ Commands
 
 ### ➤ /party
   * WIP
@@ -67,7 +67,7 @@
 
 
 
-## ✩ Map Creation
+## ★ Map Creation
 1. Design the map
     * It is a good idea to have a clear and distinct path from start to end: It is recommended to highlight this through usage of blocks or paths.
 
