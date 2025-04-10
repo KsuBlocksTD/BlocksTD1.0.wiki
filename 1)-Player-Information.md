@@ -1,10 +1,9 @@
-# **【Advanced Information for Players】**
+# 【Advanced Information for Players】
 
-## > **How to Play**
-Text
+## (1.1) How to Play
 
-## > **Commands**
-Text
 
-## > **Tips & Tricks**
-Text
+## (1.2) Commands
+
+
+## (1.3) Tips & Tricks
