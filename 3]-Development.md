@@ -3,8 +3,8 @@
 
 
 
-## - Known Bugs
-1. Non-party leaders can start the game. 
+## ★ Known Bugs
+1. Non★party leaders can start the game. 
 
 2. Players joining the party past /gamestart do not gain tools nor income. 
     * They can, however, interact with the mobs and take that income from the main party members (Distribution does not occur) 
@@ -20,7 +20,7 @@
 
 
 
-## - Incomplete Ideas
+## ★ Incomplete Ideas
 1. End Map (Partially Complete)
 
 2. Making the slowing tower's mask transparent
@@ -30,5 +30,5 @@
 
 
 
-## - Compatibility
+## ★ Compatibility
 * This plugin is currently designed for Paper Servers on Minecraft Java 1.21.4 and has no current plans for other versions. 
