@@ -1,9 +1,9 @@
-# Advanced Information for Admins
+# 【Advanced Information for Admins】
 
-## Setup & Installation
+## (2.1) Setup & Installation
 
-## Config.yml
+## (2.2) Config.yml
 
-## In-Game Commands
+## (2.3) In-Game Commands
 
-## Map Creation
+## (2.4) Map Creation
