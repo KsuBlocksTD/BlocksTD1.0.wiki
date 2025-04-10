@@ -1,6 +1,8 @@
 # 【Development Notes】
 
 
+
+
 ## - Known Bugs
 1. Non-party leaders can start the game. 
 
@@ -15,12 +17,17 @@
     * However, if a player joins the party again, it does change the income distributions ratios by another count of +1 player. 
     * This may also be a nonissue once hosted on the proxy server: They wouldn't be able to rejoin
 
+
+
+
 ## - Incomplete Ideas
 1. End Map (Partially Complete)
 
 2. Making the slowing tower's mask transparent
 
 3. Branching upgrade paths for towers
+
+
 
 
 ## - Compatibility
