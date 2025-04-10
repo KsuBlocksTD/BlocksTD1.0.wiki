@@ -30,15 +30,15 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 
 
 ## ★ More Information for Players
-[Player Actions](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--player-actions): Learn more about what you as a player can do!
+[Player Actions](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#-player-actions): Learn more about what you as a player can do!
 
-[Towers](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--towers): Learn about tower types and upgrades!
+[Towers](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#-towers): Learn about tower types and upgrades!
 
-[Mobs](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--mobs): Learn about what you're going up against!
+[Mobs](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#-mobs): Learn about what you're going up against!
 
-[Commands](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--commands): All your available commands shown and explained!
+[Commands](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#-commands): All your available commands shown and explained!
 
-[Tips & Tricks](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--tips--tricks): Might be helpful!
+[Tips & Tricks](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#-tips--tricks): Might be helpful!
 
 
 
@@ -49,13 +49,13 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 
 
 ## ★ More Information for Admins
-[Installation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#--installation): Learn how to compile and/or install the plugin & verify the plugin is running
+[Installation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#-installation): Learn how to compile and/or install the plugin & verify the plugin is running
 
-[Config.yml](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#--configyml): The configuration file detailed and explained!
+[Config.yml](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#-configyml): The configuration file detailed and explained!
 
-[Commands](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#--commands): All your available commands shown and explained!
+[Commands](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#-commands): All your available commands shown and explained!
 
-[Map Creation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#--map-creation): How to create your own functional map!
+[Map Creation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#-map-creation): How to create your own functional map!
 
 
 
@@ -66,8 +66,8 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 
 
 ## ★ Development
-[Known Bugs](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#--known-bugs): Bombyx Mori
+[Known Bugs](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#-known-bugs): Bombyx Mori
 
-[Incomplete Ideas](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#--incomplete-ideas): Ideas that did not come to fruition
+[Incomplete Ideas](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#-incomplete-ideas): Ideas that did not come to fruition
 
-[Compatibility](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#--compatibility): Compatibility notes
+[Compatibility](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#-compatibility): Compatibility notes
