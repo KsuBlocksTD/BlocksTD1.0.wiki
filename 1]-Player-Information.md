@@ -50,13 +50,13 @@
 
 ## ✩ Commands
 
-### ➤ /mtd - Minecraft Tower Defense
+### ▷ /mtd - Minecraft Tower Defense
   * /mtd hub - Teleports you (and your party members) to the Hub Zone
   * /mtd party help [page #] - Provides the help page with commands in chat
   * /mtd party create [party name]
 
 
-### ➤ /party
+### ▷ /party
   * /party accept [party name] - Accepts the latest party invite or from a specific party
   * /party deny [party name] - Denies the latest party invite or from a specific party
   * /party invite {player name} - Invite a player to your party
@@ -70,7 +70,7 @@
 
 ## ✩ Tips & Tricks
 
-### ➤ BunKat's Tips to Success
+### ▷ BunKat's Tips to Success
 > Personally, I value being able to slow mobs and AoE them down. Thus, have a player invest in Slowness effects and have them focus on applying it to as many mobs as possible! Make some splash potions on bends or dense areas to make maximum use of these clumped up mobs (remember the splash range is 2!), some sniper towers for high DPS on tanks and for the slight knockback, If you are in a party, have a DPS player upgrade their sword material and pick up strength effects to focus on the tankiest mobs! Let the towers weaken the rest! If fodder is getting tanky, get some sweeping edge too!
 
 
