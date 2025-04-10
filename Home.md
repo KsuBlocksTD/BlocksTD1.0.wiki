@@ -3,11 +3,11 @@
 
 
 
-## ✩ What is KSUBlocks Tower Defense?
+## ★ What is KSUBlocks Tower Defense?
 Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a game mode in the Tower Defense genre, notably inspired by Bloons TD6. However, we wanted to apply our own twists to it: The player is able to work solo or together with friends to defend against an oncoming wave of mobs using, not just towers, but also their own weapons and tools! Our plugin is also entirely configurable such as to allow for easy balance changes and future updates.
 
 
-## ✩ Basic Rules & Mechanics
+## ★ Basic Rules & Mechanics
 1. You have a limited number of hearts, do not lose them!
 
 2. Hoards of hostile mobs are swarming your map!
@@ -29,7 +29,7 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 
 
 
-## ✩ More Information for Players
+## ★ More Information for Players
 [Player Actions](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--player-actions): Learn more about what you as a player can do!
 
 [Towers](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/1%5D-Player-Information#--towers): Learn about tower types and upgrades!
@@ -48,7 +48,7 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 
 
 
-## ✩ More Information for Admins
+## ★ More Information for Admins
 [Installation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#--installation): Learn how to compile and/or install the plugin & verify the plugin is running
 
 [Config.yml](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#--configyml): The configuration file detailed and explained!
@@ -65,7 +65,7 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 
 
 
-## ✩ Development
+## ★ Development
 [Known Bugs](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#--known-bugs): Bombyx Mori
 
 [Incomplete Ideas](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#--incomplete-ideas): Ideas that did not come to fruition
