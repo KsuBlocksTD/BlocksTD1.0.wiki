@@ -1,10 +1,10 @@
 # 【Development Notes】
 
 
-## (3.1) Known Bugs
+## - Known Bugs
 
 
-## (3.2) Incomplete Ideas
+## - Incomplete Ideas
 
 
-## (3.3) Compatibility
+## - Compatibility
