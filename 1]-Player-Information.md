@@ -3,7 +3,7 @@
 
 
 
-## - Player Actions
+## ➤ Player Actions
 
 * Players start off with unbreakable wooden swords that can be upgraded with coins:
   * Stone
@@ -26,7 +26,7 @@
 
 
 
-## - Towers
+## ✪ Towers
 * Players can build the following tower types:
   * Basic   -  500 Coins  ->  5  Range  |  10 Damage  /  20 Ticks
   * Fast    -  300 Coins  ->  4  Range  |  3  Damage  /  5  Ticks
@@ -37,7 +37,7 @@
 
 
 
-## - Mobs
+## ✧ Mobs
 * Zombie: Basic Mob
   * Golden Chestplate Zombie: More tanky variant
 
@@ -45,7 +45,7 @@
 
 * Witch: 
 
-
+## ⟁ Test
 
 
 ## - Commands
