@@ -1,16 +1,16 @@
 # 【Advanced Players】
 
 
-## (1.1) Player Actions
+## - Player Actions
 
 
-## (1.2) Towers
+## - Towers
 
 
-## (1.3) Mobs
+## - Mobs
 
 
-## (1.4) Commands
+## - Commands
 
 
-## (1.5) Tips & Tricks
+## - Tips & Tricks
