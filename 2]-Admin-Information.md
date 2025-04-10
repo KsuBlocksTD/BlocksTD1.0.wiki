@@ -22,6 +22,9 @@
     * Once the correct build location is in place, again, go to the top-left of the screen and select the ‘Build’ option, and select ‘Build Artifacts...’ 
     * In the middle of the screen, a pop-up will display, showing the artifact that was created in Step 1. With this, select ‘Build,’ and wait for the building process to complete
 
+![image](https://github.com/user-attachments/assets/ed9ea5a2-2d6d-4047-bc31-dfb43c1a6b54)
+
+
 3. Run the server
     * In the server’s directory, it should now contain the desired plugin in the plugins folder  
     * Then, run the server (through the .bat file or through the server.jar with its GUI). Once the server is online, you may join it with the plugin enabled 
