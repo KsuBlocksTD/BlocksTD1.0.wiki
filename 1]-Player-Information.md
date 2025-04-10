@@ -76,7 +76,9 @@
 
 
 ## ★ Tips & Tricks
-![HowToWin101](https://github.com/KsuBlocksTD/BlocksTD1.0/blob/master/Wiki_Files/HowToWin101.png)
+
+![HowToWin101](https://github.com/user-attachments/assets/53542517-f9af-4107-9743-18e1b16f6563)
+
 ### ▷ BunKat's Tips to Success
 > Personally, I value being able to slow mobs and AoE them down. Thus, have a player invest in Slowness effects and have them focus on applying it to as many mobs as possible! Make some splash potions on bends or dense areas to make maximum use of these clumped up mobs (remember the splash range is 2!), some sniper towers for high DPS on tanks and for the slight knockback, If you are in a party, have a DPS player upgrade their sword material and pick up strength effects to focus on the tankiest mobs! Let the towers weaken the rest! If fodder is getting tanky, get some sweeping edge too!
 
