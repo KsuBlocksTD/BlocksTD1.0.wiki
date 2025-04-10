@@ -39,7 +39,7 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 
 
 ## - More Information for Admins
-[Setup & Installation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#--setup--installation): Learn how to compile and/or install the plugin & verify the plugin is running
+[Installation](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#--installation): Learn how to compile and/or install the plugin & verify the plugin is running
 
 [Config.yml](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/2%5D-Admin-Information#--configyml): The configuration file detailed and explained!
 
