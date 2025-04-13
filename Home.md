@@ -72,6 +72,8 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 ## ★ Development
 [Known Bugs](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#-known-bugs): Bombyx Mori
 
+[Work In Progress Fixes](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#-work-in-progress-fixes): Plans on how to fix issues
+
 [Incomplete Ideas](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#-incomplete-ideas): Ideas that did not come to fruition
 
 [Compatibility](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/3%5D-Development#-compatibility): Compatibility notes
