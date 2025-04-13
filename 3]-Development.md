@@ -7,7 +7,7 @@
 1. Non-party leaders can start the game.
 
 2. Non-party leaders can ready-up
-    * This can cause issues with towers doing damage
+    * This can cause issues with towers doing damage (Or, a lack of any attack)
 
 3. Players should not be invited into an on-goinggame
     * Users will not gain tools nor income, but can interfere with mobs (Income gained is entirely lost)
