@@ -4,7 +4,7 @@
 
 
 ## ★ Known Bugs
-1. Non★party leaders can start the game. 
+1. Non-party leaders can start the game. 
 
 2. Players joining the party past /gamestart do not gain tools nor income. 
     * They can, however, interact with the mobs and take that income from the main party members (Distribution does not occur) 
