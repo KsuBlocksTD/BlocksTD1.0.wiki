@@ -12,18 +12,21 @@
       * Towers only work for the person who readies up
   * Upon defeat, only the person who readies up is considered on a loss: Everyone else does not reset
       * Sometimes, upon defeat, health is not registered as empty: The ready-upper is not technically dying
+  * Players should not be invited into an on-going game
+      * Users will not gain tools nor income, but can interfere with mobs (Income gained is entirely lost)
+      * This is a nonissue on the KSU server as party members are brought to an individual proxy serverjoining the party past /gamestart do not gain tools nor income.
 
 * Towers
   * Party members can sell other people's towers
   * Party members can upgrade other people's towers
   * Selling a tower only returns you the base cost, not including any upgrade investments
 
-* Upon defeat, health isn't registering as empty: The ready-upper is not technically dying
-    * However, they are able to start a new game
+* Mobs
+  * Enderman sometimes teleport off the map upon being attacked
 
-* Players should not be invited into an on-going game
-    * Users will not gain tools nor income, but can interfere with mobs (Income gained is entirely lost)
-    * This is a nonissue on the KSU server as party members are brought to an individual proxy serverjoining the party past /gamestart do not gain tools nor income.
+* Game
+  * Upon defeat, health isn't registering as empty: The ready-upper is not technically dying
+      * However, they are able to start a new game
 
 
 
