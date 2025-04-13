@@ -22,6 +22,8 @@
 
 ## ★ Incomplete Ideas
 1. End Map (Partially Complete)
+![IncompleteEnd](https://github.com/user-attachments/assets/f1edb74a-fd18-4e62-872c-3a16621b1061)
+
 
 2. Making the slowing tower's mask transparent
 
