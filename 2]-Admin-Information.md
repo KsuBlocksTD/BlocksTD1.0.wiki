@@ -47,10 +47,6 @@
 
 ## ★ Commands
 
-### ▷ /party
-  * WIP
-
-
 ### ▷ /tdmap - Tower Defense Map
   * /tdmap help [page #] – Shows the list of all tdmap commands 
   * /tdmap list [page #] – Shows the list of all existing maps 
@@ -64,8 +60,9 @@
 
 ### ▷ /Apply-Upgrade
   * /Apply-Upgrade {upgrade-type} {tier} - Self apply an upgrade
-    * Valid upgrade types are Swiftness, Strength, Material, Slowness, Sweeping Edge
-    * Valid tier values are 0-5
+    * Valid upgrade types are SWIFTNESS, STRENGTH, MATERIAL, SLOWNESS, SWEEPING EDGE
+      * Must be in all-caps
+      * Valid tier values are 0-5
 
 
 
