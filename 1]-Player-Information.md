@@ -109,4 +109,5 @@
 ### ▷ BunKat's Tips to Success
 > Personally, I value being able to slow mobs and AoE them down. Thus, have a player invest in Slowness effects and have them focus on applying it to as many mobs as possible! Make some splash potions on bends or dense areas to make maximum use of these clumped up mobs (remember the splash range is 2!), some sniper towers for high DPS on tanks and for the slight knockback, If you are in a party, have a DPS player upgrade their sword material and pick up strength effects to focus on the tankiest mobs! Let the towers weaken the rest! If fodder is getting tanky, get some sweeping edge too!
 
-
+### ▷ mthyuu's Tips to Success
+> For me, if you're single-player, surviving as long as you can, on as little as you can, tends to work out for me very well. This allows you to bank your points to buy a more expensive tower, as well as stand and attack before the mobs reach said tower to soften up the group. And with that, you'll likely be pretty close to a tower's attack speed upgrade (which I definitely tend to prefer to range in many cases). With the sniper tower in specific, you can have a very good amount of both immediately, especially with that attack speed upgrade right around the corner. This gives a great risk/reward payout, and makes it that much more satisfying if you can come out on top.
