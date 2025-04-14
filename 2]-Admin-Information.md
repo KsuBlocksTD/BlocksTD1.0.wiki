@@ -118,8 +118,6 @@
   * /tdmap removepath {map ID} {path ID} - Removes a path from a map
   * /tdmap setdefault {map ID} - Sets a map as the default map
 
-
-
 ### ▷ /apply-upgrade
   * /apply-upgrade {upgrade-type} {tier} - Self apply an upgrade
     * Valid upgrade types are SWIFTNESS, STRENGTH, MATERIAL, SLOWNESS, SWEEPING EDGE
@@ -141,6 +139,9 @@
     * By default, this location is null in config
     * This command takes the executor's exact game location, yaw, and pitch to be set for /mtd hub command
     * Once set, the server must be reloaded for this change to take effect
+
+
+
 
 ## ★ Map Creation
 1. Design the map
