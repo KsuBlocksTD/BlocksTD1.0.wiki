@@ -124,13 +124,17 @@
   * /apply-upgrade {upgrade-type} {tier} - Self apply an upgrade
     * Valid upgrade types are SWIFTNESS, STRENGTH, MATERIAL, SLOWNESS, SWEEPING EDGE
       * Must be in all-caps
-      * Valid tier values are 0-5
+      * Valid tier values are 0-5 by default __- (Editable in config.yml)__
 
 ### ▷ /addcoins
   * /addcoins {player name} {coin count}
     * Gives the selected player the chosen amount of coins
+    * Valid coin amounts from 1-100,000 in a single use
 
-
+### ▷ /setround
+  * /setround {round number}
+    * Sets the current game's round number to the specified number
+    * Does not have a current maximum, though the game end is generally considered to be past round 50
 
 
 ## ★ Map Creation
