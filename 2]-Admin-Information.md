@@ -120,13 +120,13 @@
 
 
 
-### ▷ /Apply-Upgrade
-  * /Apply-Upgrade {upgrade-type} {tier} - Self apply an upgrade
+### ▷ /apply-upgrade
+  * /apply-upgrade {upgrade-type} {tier} - Self apply an upgrade
     * Valid upgrade types are SWIFTNESS, STRENGTH, MATERIAL, SLOWNESS, SWEEPING EDGE
       * Must be in all-caps
       * Valid tier values are 0-5
 
-### ▷ /Apply-Upgrade
+### ▷ /addcoins
   * /addcoins {player name} {coin count}
     * Gives the selected player the chosen amount of coins
 
