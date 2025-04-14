@@ -35,6 +35,7 @@
 * Party
     * If the party leader leaves the game, it should take the other players out of the game as well
     * If the non-leader players leave the game, the towers should go to the owner and they should be unable to leave the party at all without also leaving the game
+    * All /party commands should be hidden/unusable for non-op players
 
 * JavaDocs
     * We plan on working and creating a JavaDocs for our plugin (Expected to be complete on the week of April 14th)
@@ -50,7 +51,7 @@
 
 3. Branching upgrade paths for towers
 
-
+4. Viewable leader-board system in hub area
 
 
 ## ★ Compatibility
