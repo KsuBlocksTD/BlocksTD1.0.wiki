@@ -31,10 +31,13 @@
 
 
 
-## ★ Work In Progress Fixes
+## ★ Work In Progress
 * Party
     * If the party leader leaves the game, it should take the other players out of the game as well
     * If the non-leader players leave the game, the towers should go to the owner and they should be unable to leave the party at all without also leaving the game
+
+* JavaDocs
+    * We plan on working and creating a JavaDocs for our plugin (Expected to be complete on the week of April 14th)
 
 
 
