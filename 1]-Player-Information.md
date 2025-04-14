@@ -92,6 +92,7 @@
 
 ### ▷ Gameplay Commands
   * /startgame <map> - Choose a map to play on
+  * /quitgame - Ends the game you are in
   * /readyup - Once you have selected a map, you can ready up to begin the game
   * /givecoins - Give coins to your ally
 
