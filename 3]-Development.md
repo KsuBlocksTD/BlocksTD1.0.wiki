@@ -26,7 +26,7 @@
 
 * Game
   * Upon defeat, health isn't registering as empty: The ready-upper is not technically dying
-      * However, they are able to start a new game
+      * However, all game data is properly handled, and they are able to start a new game as expected
 
 
 
