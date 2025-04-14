@@ -57,10 +57,9 @@
 
 
 ## ★ Mobs
-* Zombie: Basic mob
-  * Armored Zombie: Stronger variant
-    * Zombies have an increased chance of having armor as rounds progress
-    * Zombies have increased armor tiers as rounds progress
+* Zombie: Basic enemy
+  * Zombies have an increased chance of having armor as rounds progress
+  * Zombies have increased armor tiers as rounds progress
 
 * Iron Golem: Gives nearby zombies' resistance
 
