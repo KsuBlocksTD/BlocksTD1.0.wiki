@@ -34,13 +34,70 @@
 
 
 ## ★ Config.yml
+`If the value is blank or is the commented out value next to its input, it is default`
 
-### ▷ Upgrades
-  * WIP
+`If the value is blank and has no comment, it has no default value`
+
+`Example: default-time: 450 # 1000`
+
+`This means the current default time is 450, but the default value is 1000`
+
+### ▷ Settings
+  * natural-mob-spawn | motd | greet-player
+    * Controls daylight: Can be disabled or given a default value
+  * weather-cycle
+    * Controls weather: Can be disabled or given a default value
+  * natural-mob-spawn
+    * Controls whether mobs can normally spawn: Has no values to ensure game integrity
+  * motd | greet-player
+    * MOTD and greet-player appear as the players enter the server proxy: Can be disabled or given a new message
 
 
-### ▷ Economy
-  * WIP
+### ▷ Spawn
+  * world | x | y | z | yaw | pitch
+    * Set the player's spawn location
+
+
+### ▷ Attributes
+  * upgrades
+    * universal
+      * Change the max round level or costs of all purchaseables by a factor
+    
+    * player
+      * speed
+        * Max level and cost can be changed 
+      * strength
+        * Max level and cost can be changed
+      * Sword
+        * material | slowness | sweeping-edge
+          * Max level and cost can be changed
+            * Slowness: Can also have changed duration or if upgrades increase duration
+    * towers
+      * universal
+        * Change tower's upgrade strength or cost multipliers
+      * basic | fast | sniper | splash | slow
+        * Change the basic tower's radius, attacksp, damage, cost, and tier-one values
+          * Splash: Can also have their damageAOE adjusted
+
+  * Mobs
+    * universal
+      * health-multiplier | reward-multiplier
+        * The health of mobs and coins can be multiplied
+      * effect-radius
+        * Special mobs can have the radius of their effects changed (This is discussed in Player Information under Mobs)
+
+    * zombie | iron-golem | witch | piglin | blaze
+        * Their reward values can be changed
+
+  * Players
+    * round-end-bonus
+      * Players will be rewarded a bonus based on a base value and the round they are on: These values can be changed
+    * attribute-multipliers
+      * attack
+        * speed | range | damage
+          * These values can be changed to provide a multiplier effect on player's weapons
+        * base-speed
+          * These values change the player's movement speed
 
 
 
@@ -48,14 +105,19 @@
 ## ★ Commands
 
 ### ▷ /tdmap - Tower Defense Map
-  * /tdmap help [page #] – Shows the list of all tdmap commands 
-  * /tdmap list [page #] – Shows the list of all existing maps 
-  * /tdmap create {map ID} – Creates a new map with corresponding ID 
-  * /tdmap delete {map ID} - Deletes the map with corresponding ID 
-  * /tdmap default {map ID} - Sets this map as the default 
-  * /tdmap addwp {map ID} – Adds a waypoint to current position for mob pathing 
+  * /tdmap addbranch {map ID} {path ID}- Adds a branching path for mob pathing
+  * /tdmap addwp {map ID} – Adds a waypoint to your current position for mob pathing
   * /tdmap clearwp {map ID} - Removes all existing waypoints on the map 
+  * /tdmap create {map ID} – Creates a new map with corresponding ID
+  * /tdmap createpath {map ID} {path ID} – Creates a new branching path for mob pathing
+  * /tdmap delete {map ID} - Deletes the map with corresponding ID 
   * /tdmap info {map ID} - Shows all waypoints' positions on the map
+  * /tdmap list [page #] – Shows the list of all existing maps 
+  * /tdmap pathinfo {map ID} {path ID} - Shows a path's list of waypoints
+  * /tdmap paths {map ID} - Shows a map's list of paths (their ID) and their total waypoint count
+  * /tdmap removepath {map ID} {path ID} - Removes a path from a map
+  * /tdmap setdefault {map ID} - Sets a map as the default map
+
 
 
 ### ▷ /Apply-Upgrade
@@ -64,17 +126,22 @@
       * Must be in all-caps
       * Valid tier values are 0-5
 
+### ▷ /Apply-Upgrade
+  * /addcoins {player name} {coin count}
+    * Gives the selected player the chosen amount of coins
+
 
 
 
 ## ★ Map Creation
 1. Design the map
-    * It is a good idea to have a clear and distinct path from start to end: It is recommended to highlight this through usage of blocks or paths.
+    * It is a good idea to have a clear and distinct path from start to end: It is recommended to highlight this through usage of blocks or Minecraft paths.
 
 2. Create Map ID
-    * Use /tdmap create {ID}
-      * Create a new map and assign it an ID. 
-    * Set this map as your default.
+    * Use /tdmap create {map ID}
+      * Create a new map and assign it an ID.
+    * Use /tdmap setdefault {map ID}
+      * Set it as the default map to begin working on it
 
 3. Pick Waypoints
     * Create a waypoint at the start.
@@ -82,8 +149,15 @@
     * Turn, and walk until the next turn again. Add another waypoint.
       * Repeat this process until the end. The final waypoint is considered the "end" where mobs that make it to there will remove hearts.
 
+4. (Optional) Add Branches/Paths 
+    * If there are multiple paths for mobs to spawn, use /tdmap createpath {map ID} {path ID}
+      * Update this new path with waypoints
+    * If there are spots where you want mobs to deviate from an existing path, use /tdmap addbranch {map ID}
+      * Update this branching path with waypoints
+
 4. Verify
     * Run /tdmap info {map ID}
       * Verify the waypoints
+      * Further information will be provided about deeper information
     * Test run the map by starting a game with the map's ID
       * See where the mobs go: If it is correct, you are done! Otherwise, run /tdmap clearwp {map ID} and remake the path.
