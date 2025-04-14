@@ -55,16 +55,23 @@
 
 
 
-
 ## ★ Mobs
+* Zombie: Basic mob
+  * Armored Zombie: Stronger variant
+    * Zombies have an increased chance of having armor as rounds progress
+    * Zombies have increased armor tiers as rounds progress
 
-### ▷ Basic Mobs
-* Zombie:
-  * Golden Chestplate Zombie: More tanky variant
-* Iron Golem: Tanky Mob
+* Iron Golem: Gives nearby zombies' resistance
 
-### ▷ Support Mobs
-* Witch: 
+* Witch: Heals nearby zombies
+
+* Enderman: Doubles nearby zombies' double speed
+
+* Pigins: Increases nearby zombies' max health
+
+* Blazes: Makes nearby zombies' invulnerable to towers
+
+![Mob Lineup](https://github.com/user-attachments/assets/ae11d7d6-4f1c-4d94-b92a-536ae051ef48)
 
 
 
