@@ -49,7 +49,7 @@
   * Fast    -  300 Coins  ->  4  Range  |  3  Damage  /  5  Ticks
   * Slow    -  450 Coins  ->  7  Range  |  2  Damage  /  25 Ticks  |  5 Second Slow  (Level 2)
   * Sniper  -  750 Coins  ->  15 Range  |  25 Damage  /  60 Ticks  |  Slightly knocks back
-  * Splash  -  900 Coins  ->  6  Range  |  8  Damage  /  30 Ticks  |  2 Splash Range, 0.5 Second Slow (Level 2)
+  * Splash  -  900 Coins  ->  6  Range  |  8  Damage  /  30 Ticks  |  2 Splash Range, 0.5 Second Slow (Level 2 Slowness)
 
 ![Towers](https://github.com/user-attachments/assets/cbb3b336-f75f-4d27-b391-9f8770233a1c)
 
