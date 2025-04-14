@@ -87,10 +87,10 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 
 
 ## ★ Map Philosophy
-[Tutorial - Plains](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/4)-Map-Philosophy#-map-1-plains): Beginners start somewhere!
+[Tutorial - Plains](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/4%5D-Map-Philosophy#-map-1-plains): Beginners start somewhere!
 
-[Easy - Cherry Blossom Valley](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/4)-Map-Philosophy#-map-2-cherry-blossom-valley): Serene with complexity
+[Easy - Cherry Blossom Valley](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/4%5D-Map-Philosophy#-map-2-cherry-blossom-valley): Serene with complexity
 
-[Medium - Cityscape](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/4)-Map-Philosophy#-map-3-cityscape): Terrain starts becoming an obstacle
+[Medium - Cityscape](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/4%5D-Map-Philosophy#-map-3-cityscape): Terrain starts becoming an obstacle
 
-[Hard - Nether](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/4)-Map-Philosophy#-map-4-nether): Branching paths, dangerous terrain
+[Hard - Nether](https://github.com/KsuBlocksTD/BlocksTD1.0/wiki/4%5D-Map-Philosophy#-map-4-nether): Branching paths, dangerous terrain
