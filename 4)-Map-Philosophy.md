@@ -3,7 +3,7 @@
 
 
 
-## ★ Map 1: Tutorial Area
+## ★ Map 1: Plains
 ![image](https://github.com/user-attachments/assets/05a560c7-cc77-4f7b-bf8f-80400de889da)
 
 `The chosen biome of inspiration for each level is meant to intuitively reflect its difficulty. Because the tutorial map is meant to be an introduction to the game, the biome chosen was the Plains as it is typically regarded as a “default” biome for Minecraft. The familiarity of this will show players a sense of comfort and safety as they learn to play the game mode. The pathing is the simplest of all maps, with no mountains or visual blocks. The red blocks on each end of the path represent the beginning and end. The stone target blocks with brown dirt surrounding them visually show where the towers will be placed.`
