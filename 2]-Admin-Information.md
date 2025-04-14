@@ -136,6 +136,11 @@
     * Sets the current game's round number to the specified number
     * Does not have a current maximum, though the game end is generally considered to be past round 50
 
+### ▷ /setspawn
+  * /setspawn
+    * By default, this location is null in config
+    * This command takes the executor's exact game location, yaw, and pitch to be set for /mtd hub command
+    * Once set, the server must be reloaded for this change to take effect
 
 ## ★ Map Creation
 1. Design the map
