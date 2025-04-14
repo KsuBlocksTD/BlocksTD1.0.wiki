@@ -35,7 +35,8 @@
 
 
 * Players can build towers with coins
-  * These towers can be upgraded, gaining some of the following: Damage, range, fire rate, improved utility
+  * These towers can be upgraded by right clicking them
+    * The GUI will provide stats alongside allowing the player to spend coins to upgrade damage or range
 
 
 
@@ -81,17 +82,13 @@
 ### ▷ /mtd - Minecraft Tower Defense
   * /mtd hub - Teleports you (and your party members) to the Hub Zone
   * /mtd party help [page #] - Provides the help page with commands in chat
-  * /mtd party create [party name]
-
-
-### ▷ /party
-  * /party accept [party name] - Accepts the latest party invite or from a specific party
-  * /party deny [party name] - Denies the latest party invite or from a specific party
-  * /party invite {player name} - Invite a player to your party
-    * /party ask {player name} - Invite a player to your party
-  * /party ignore {party name} - Mute a party
-  * /party info [party name] - Shows leader, members, and number of online members in a party
-  * /party kick [player name] - Kicks a player from your party
+  * /mtd party create - Creates a party to invite players into
+  * /mtd party delete - Disbands the party if you are the leader
+  * /mtd party info - Shows leaders, mods, members, and online players in your party
+  * /mtd party invite - Invites players to your party
+  * /mtd party kick - Removes players from your party
+  * /mtd party leave - Leave the party
+  * /mtd party view-all - Shows all parties 
 
 
 
