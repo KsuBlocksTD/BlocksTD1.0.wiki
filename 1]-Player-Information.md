@@ -67,9 +67,9 @@
 
 * Enderman: Doubles nearby zombies' double speed
 
-* Pigins: Increases nearby zombies' max health
+* Piglin: Increases nearby zombies' max health
 
-* Blazes: Makes nearby zombies' invulnerable to towers
+* Blaze: Makes nearby zombies' invulnerable to towers
 
 ![Mob Lineup](https://github.com/user-attachments/assets/ae11d7d6-4f1c-4d94-b92a-536ae051ef48)
 
