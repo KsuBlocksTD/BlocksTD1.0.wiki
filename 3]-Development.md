@@ -42,6 +42,9 @@
 * JavaDocs
     * We plan on working and creating a JavaDocs for our plugin (Expected to be complete on the week of April 14th)
 
+* One-Time Consumables
+    * We are considering have one time consumables, such as potions (slowness, harm, etc) that the player can buy and use.
+
 
 
 ## ★ Incomplete Ideas
@@ -54,6 +57,8 @@
 3. Branching upgrade paths for towers
 
 4. Viewable leader-board system in hub area
+
+5. Ranged Weapons (Bow/Crossbow for the Player)
 
 
 ## ★ Compatibility
