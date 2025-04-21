@@ -45,7 +45,7 @@
 
 ### ▷ Upgrade & Build
 * Players can build the following tower types:
-  * Basic   -  500 Coins  ->  5  Range  |  10 Damage  /  20 Ticks
+  * Wizard   -  500 Coins  ->  5  Range  |  10 Damage  /  20 Ticks
   * Fast    -  300 Coins  ->  4  Range  |  3  Damage  /  5  Ticks
   * Slow    -  450 Coins  ->  7  Range  |  2  Damage  /  25 Ticks  |  5 Second Slow  (Level 2)
   * Sniper  -  750 Coins  ->  15 Range  |  25 Damage  /  60 Ticks  |  Slightly knocks back
