@@ -61,15 +61,15 @@
   * Zombies have an increased chance of having armor as rounds progress
   * Zombies have increased armor tiers as rounds progress
 
-* Iron Golem: Gives nearby zombies' resistance
+* Iron Golem: Gives nearby zombies resistance
 
 * Witch: Heals nearby zombies
 
-* Enderman: Doubles nearby zombies' double speed
+* Silverfish: Doubles nearby zombies' speed
 
 * Piglin: Increases nearby zombies' max health
 
-* Blaze: Makes nearby zombies' invulnerable to towers
+* Blaze: Makes nearby zombies invulnerable to towers
 
 ![Mob Lineup](https://github.com/user-attachments/assets/ae11d7d6-4f1c-4d94-b92a-536ae051ef48)
 
