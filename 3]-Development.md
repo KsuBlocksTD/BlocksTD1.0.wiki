@@ -7,25 +7,26 @@
 * Party
   * Non-party leaders can start the game.
   * Non-party leaders can ready-up
-      * This can cause issues with towers doing damage (Or, a lack of any attack)
-  * The person who readies up is considered as playing the game, but party members do not
+      * (__FIXED__) This can cause issues with towers doing damage (Or, a lack of any attack)
+  * (__FIXED__) The person who readies up is considered as playing the game, but party members do not
       * Towers only work for the person who readies up
-  * Upon defeat, only the person who readies up is considered on a loss: Everyone else does not reset
+  * (__FIXED__) Upon defeat, only the person who readies up is considered on a loss: Everyone else does not reset
       * Sometimes, upon defeat, health is not registered as empty: The ready-upper is not technically dying
   * Players should not be invited into an on-going game
       * Users will not gain tools nor income, but can interfere with mobs (Income gained is entirely lost)
       * This is a nonissue on the KSU server as party members are brought to an individual proxy serverjoining the party past /gamestart do not gain tools nor income.
 
 * Towers
-  * Party members can sell other people's towers
-  * Party members can upgrade other people's towers
-  * Selling a tower only returns you the base cost, not including any upgrade investments
+  * (__FIXED__) Party members can sell other people's towers
+  * (__FIXED__) Party members can upgrade other people's towers
+  * (__FIXED__) Selling a tower only returns you the base cost, not including any upgrade investments
 
 * Mobs
   * Enderman sometimes teleport off the map upon being attacked
+    * (__REWORKED__) Enderman have since been replaced with silverfish
 
 * Game
-  * Upon defeat, health isn't registering as empty: The ready-upper is not technically dying
+  * (__FIXED__) Upon defeat, health isn't registering as empty: The ready-upper is not technically dying
       * However, all game data is properly handled, and they are able to start a new game as expected
 
 
@@ -38,6 +39,7 @@
     * If the party leader leaves the game, it should take the other players out of the game as well
     * If the non-leader players leave the game, the towers should go to the owner and they should be unable to leave the party at all without also leaving the game
     * All /party commands should be hidden/unusable for non-op players
+      * (__CHANGED__) All /party commands are hidden as of now, but not unusable
 
 * JavaDocs
     * We plan on working and creating a JavaDocs for our plugin (Expected to be complete on the week of April 14th)
@@ -56,7 +58,7 @@
 
 3. Branching upgrade paths for towers
 
-4. Viewable leader-board system in hub area
+4. (__ADDED__) Viewable leader-board system in hub area
 
 5. Ranged Weapons (Bow/Crossbow for the Player)
 
