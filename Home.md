@@ -25,6 +25,9 @@ Our project, KSUBlocks Tower Defense, is a Minecraft Plugin designed to create a
 
 4. Accomplish record scores to make it onto the leader-board!
 
+![image](https://github.com/user-attachments/assets/887471cc-3640-41d7-bbae-b528cfd31639)
+
+
 
 
 
