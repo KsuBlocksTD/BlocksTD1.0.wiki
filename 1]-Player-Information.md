@@ -71,7 +71,17 @@
 
 * Blaze: Makes nearby zombies invulnerable to towers
 
-![Mob Lineup](https://github.com/user-attachments/assets/ae11d7d6-4f1c-4d94-b92a-536ae051ef48)
+
+[//]: # (Images have both dimensions at 150 or less: It lets it fit nicely with 6-7 images per row, adjust as mobs are added)
+
+![Zombie_JE3_BE2](https://github.com/user-attachments/assets/51347b4c-5601-41be-ba69-2ae12cee0e28)
+![Zombie_in_diamond_armor](https://github.com/user-attachments/assets/84f82bb0-4e91-4200-b6c1-d389f86ded3b)
+![Iron_Golem_JE2_BE2](https://github.com/user-attachments/assets/40a4f780-ee0a-4911-9f54-390dddfa8a17)
+![Witch_JE3](https://github.com/user-attachments/assets/a8fe12aa-5101-41d6-a60f-14b5b36ac93c)
+![Silverfish_JE1_BE1](https://github.com/user-attachments/assets/2a16006b-48d6-4f1e-9d53-cdd1426a4d5f)
+![Piglin](https://github.com/user-attachments/assets/7b56cc35-f6a1-4837-891f-f8ef96d324c2)
+![Blaze](https://github.com/user-attachments/assets/1cfbd65a-4055-4a32-93c2-316dae27959e)
+
 
 
 
