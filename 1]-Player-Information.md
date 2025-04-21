@@ -13,7 +13,9 @@
   * Diamond
   * Netherite
 
-![Swords](https://github.com/user-attachments/assets/efc37a64-fa40-4b3e-ae1a-94197830f6e4)
+![Upgrade Swords](https://github.com/user-attachments/assets/149a781a-a1a2-4bb2-ab46-80f16751888d)
+
+
 
 
 ### ▷ Enchant Sword
@@ -21,8 +23,9 @@
   * Sweeping Edge
   * Slowness
 
-![Enchanted_Book_JE1_BE1](https://github.com/user-attachments/assets/a1ef4a6c-3aa3-48d1-9bb0-1973b5825d11)
-![Slowness_JE4](https://github.com/user-attachments/assets/0be01bba-0b2c-4399-91f4-fe609deed1e7)
+![Enchant Swords](https://github.com/user-attachments/assets/e2fe8b2e-15b9-4e49-85cc-96020ce1b05a)
+
+
 
 
 ### ▷ Self-Apply Statuses
@@ -30,13 +33,18 @@
   * Strength
   * Swiftness
 
-![Strength_JE3_BE2](https://github.com/user-attachments/assets/05da4df7-757f-47ef-8d92-74ffd309b61f)
-![Speed_JE3_BE2](https://github.com/user-attachments/assets/1d922fa6-da30-432c-94d5-b8fe417fcbc2)
+![Self Status](https://github.com/user-attachments/assets/a2a33e83-9d27-4c0e-8721-d11040210c8a)
 
 
+
+
+### ▷ Buy Towers
 * Players can build towers with coins
   * These towers can be upgraded by right clicking them
     * The GUI will provide stats alongside allowing the player to spend coins to upgrade damage or range
+
+![image](https://github.com/user-attachments/assets/8ed8f76d-fea7-44e5-bd94-73f5d88d0a93)
+
 
 
 
