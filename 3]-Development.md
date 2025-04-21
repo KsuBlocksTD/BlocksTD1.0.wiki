@@ -60,7 +60,7 @@
 
 4. (__ADDED__) Viewable leader-board system in hub area
 
-5. Ranged Weapons (Bow/Crossbow for the Player)
+5. Flying Mobs & Ranged Weapons (Bow/Crossbow for the Player)
 
 
 ## ★ Compatibility
