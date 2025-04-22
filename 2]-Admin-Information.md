@@ -140,6 +140,11 @@
     * This command takes the executor's exact game location, yaw, and pitch to be set for /mtd hub command
     * Once set, the server must be reloaded for this change to take effect
 
+### ▷ /lb-reload
+  * /lb-reload
+    * This command is short for 'leaderboard reload'
+    * This function reloads any changes made to any of the leaderboards' in their DH config file, as well as requeries the database to obtain the most up to date information
+    * This command is a combination of DecentHologram's '/dh reload' command, and an instant reload of the lb's data which reoccurs by default every 3 minutes 
 
 
 
