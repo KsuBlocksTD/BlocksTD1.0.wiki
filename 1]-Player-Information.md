@@ -105,7 +105,7 @@
   * /mtd party invite - Invites players to your party
   * /mtd party kick - Removes players from your party
   * /mtd party leave - Leave the party
-  * /mtd party view-all - Shows all parties
+  * /mtd party list - Shows all parties
 
 ### ▷ Gameplay Commands
   * /startgame <map> - Choose a map to play on
