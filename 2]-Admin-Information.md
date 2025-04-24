@@ -104,6 +104,18 @@
 
 ## ★ Commands
 
+### ▷ Other Plugin Commands
+  * This plugin also relies on other plugins for their commands
+  * Please refer to our [resources](https://github.com/KsuBlocksTD/BlocksTD1.0/blob/master/readme.md) page to learn more about each plugin's usage and documentation
+  * __Plugins ( /{usage} )__
+    * PartiesAPI (party)
+    * PlaceholderAPI (papi)
+    * ajLeaderboards (ajlb)
+    * DecentHolograms (dh)
+    * LuckPerms (lp)
+      * All BlocksTD command perms are registered under the 'blockstd' base perm
+    * SimpleScore (sb)
+
 ### ▷ /tdmap - Tower Defense Map
   * /tdmap addbranch {map ID} {path ID}- Adds a branching path for mob pathing
   * /tdmap addwp {map ID} – Adds a waypoint to your current position for mob pathing
