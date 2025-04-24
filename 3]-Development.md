@@ -39,9 +39,6 @@
 * Party
     * If the party leader leaves the game, it should take the other players out of the game as well
     * If the non-leader players leave the game, the towers should go to the owner and they should be unable to leave the party at all without also leaving the game
-    * All /party commands should be hidden/unusable for non-op players
-      * (__CHANGED__) All /party commands are hidden as of now, but not unusable
-      * /party subcommands: <help>, <create>, <accept>/<deny>, <invite>, <info>, 
 
 * JavaDocs
     * We plan on working and creating a JavaDocs for our plugin (Expected to be complete on the week of April 14th)
