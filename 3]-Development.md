@@ -34,7 +34,7 @@
 
 ## ★ Work In Progress
 * Commands
-    * (__FIXED (via LuckPerms Plugin__) Ensure all non-necessary-commands are properly restricted to admin/op players
+    * (__FIXED via LuckPerms Plugin__) Ensure all non-necessary-commands are properly restricted to admin/op players
 
 * Party
     * If the party leader leaves the game, it should take the other players out of the game as well
